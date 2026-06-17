@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: fct_claims
+    description: "Claim-grain fact table enriched with member, provider, and denial attributes plus revenue-cycle timing metrics. Primary table for the Looker explore."
+    columns:
+      - name: claim_id
+        tests: [unique, not_null]
+      - name: denial_rate_inputs
+        description: "Use is_denied / is_adjudicated flags to compute denial rate in BI."
+  - name: agg_revenue_cycle_monthly
+    description: "One row per service month. Drives the executive revenue-cycle dashboard."
+    columns:
+      - name: service_month_start
+        tests: [unique, not_null]
+      - name: denial_rate
+        description: "Denied claims / adjudicated claims for the month."
+  - name: agg_denials_by_reason
+    description: "Denial counts and dollar impact by reason code and category."

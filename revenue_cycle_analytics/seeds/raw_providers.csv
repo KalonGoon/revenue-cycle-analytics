@@ -1,0 +1,81 @@
+provider_id,specialty,provider_state
+P0001,Behavioral Health,NY
+P0002,Primary Care,GA
+P0003,Cardiology,IL
+P0004,Orthopedics,WA
+P0005,Orthopedics,IL
+P0006,Primary Care,GA
+P0007,Orthopedics,FL
+P0008,OB/GYN,NY
+P0009,Radiology,IL
+P0010,Behavioral Health,FL
+P0011,Behavioral Health,IL
+P0012,Radiology,WA
+P0013,Primary Care,CA
+P0014,Orthopedics,WA
+P0015,Behavioral Health,CA
+P0016,Orthopedics,GA
+P0017,Primary Care,CA
+P0018,Primary Care,GA
+P0019,Orthopedics,IL
+P0020,Endocrinology,GA
+P0021,Behavioral Health,WA
+P0022,Endocrinology,GA
+P0023,Primary Care,GA
+P0024,Primary Care,GA
+P0025,Cardiology,NY
+P0026,Orthopedics,TX
+P0027,Primary Care,FL
+P0028,Primary Care,FL
+P0029,Behavioral Health,GA
+P0030,Orthopedics,GA
+P0031,Orthopedics,NY
+P0032,Orthopedics,FL
+P0033,Radiology,IL
+P0034,Orthopedics,MA
+P0035,Radiology,GA
+P0036,Orthopedics,WA
+P0037,Behavioral Health,TX
+P0038,Primary Care,MA
+P0039,Cardiology,IL
+P0040,OB/GYN,NY
+P0041,Cardiology,NY
+P0042,Radiology,TX
+P0043,Behavioral Health,IL
+P0044,OB/GYN,WA
+P0045,Behavioral Health,CA
+P0046,Dermatology,TX
+P0047,Dermatology,IL
+P0048,Cardiology,CA
+P0049,Primary Care,FL
+P0050,Primary Care,FL
+P0051,Endocrinology,NY
+P0052,Behavioral Health,WA
+P0053,OB/GYN,FL
+P0054,OB/GYN,CA
+P0055,Radiology,CA
+P0056,Primary Care,IL
+P0057,Dermatology,WA
+P0058,Cardiology,FL
+P0059,Orthopedics,WA
+P0060,Cardiology,NY
+P0061,Primary Care,FL
+P0062,Radiology,IL
+P0063,Cardiology,GA
+P0064,Primary Care,MA
+P0065,OB/GYN,NY
+P0066,Radiology,GA
+P0067,Orthopedics,IL
+P0068,Dermatology,WA
+P0069,Behavioral Health,WA
+P0070,Dermatology,GA
+P0071,Primary Care,FL
+P0072,Primary Care,CA
+P0073,Orthopedics,GA
+P0074,Dermatology,MA
+P0075,Behavioral Health,GA
+P0076,Behavioral Health,CA
+P0077,Cardiology,MA
+P0078,Endocrinology,WA
+P0079,Behavioral Health,CA
+P0080,OB/GYN,FL

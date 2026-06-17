@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: stg_claims
+    description: "One row per claim, cleaned and typed from the raw claims feed."
+    columns:
+      - name: claim_id
+        description: "Primary key for a claim."
+        tests: [unique, not_null]
+      - name: claim_status
+        description: "Adjudication status of the claim."
+        tests:
+          - accepted_values:
+              values: ['paid','denied','pending']
+      - name: member_id
+        tests:
+          - relationships:
+              to: ref('stg_members')
+              field: member_id
+  - name: stg_members
+    description: "Enrolled members with plan type and risk-adjustment score."
+    columns:
+      - name: member_id
+        tests: [unique, not_null]
+  - name: stg_providers
+    description: "Network providers and specialties."
+    columns:
+      - name: provider_id
+        tests: [unique, not_null]
+  - name: stg_denial_reasons
+    description: "Reference table mapping denial codes to descriptions and categories."
+    columns:
+      - name: denial_reason_code
+        tests: [unique, not_null]

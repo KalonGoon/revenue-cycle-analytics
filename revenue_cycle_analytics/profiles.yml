@@ -1,0 +1,7 @@
+claims_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: claims.duckdb
+      threads: 4

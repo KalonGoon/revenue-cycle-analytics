@@ -1,0 +1,9 @@
+denial_reason_code,denial_reason_desc,denial_category
+CO-16,Claim/service lacks information needed for adjudication,Administrative
+CO-29,Time limit for filing has expired,Timely Filing
+CO-97,Service bundled into another service already adjudicated,Bundling
+CO-50,Service not deemed medically necessary,Medical Necessity
+CO-11,Diagnosis inconsistent with the procedure,Coding
+CO-18,Duplicate claim or service,Duplicate
+CO-45,Charge exceeds fee schedule / contracted amount,Pricing
+PR-1,Deductible amount (patient responsibility),Patient Responsibility
